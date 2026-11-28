@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Virohana Dental Clinic, based in Bengaluru, India, specializes in basal dental implants and same‑day fixed teeth without bone grafting. The clinic offers a range of dental services including root canals, orthodontics, cosmetic dentistry, prosthodontics, oral surgery, laser dentistry, and gum disease treatment. Led by Dr Roshini Shetty, a certified basal implantologist with over 15 years of experience, the clinic serves patients with diabetes, low bone density, and other special needs, providing consultations for a fee of ₹500.
+Virohana Dental Clinic, based in Bengaluru, India, specializes in basal dental implants, same‑day fixed teeth, laser dentistry, orthodontics, cosmetic dentistry and full‑mouth rehabilitation. Led by Dr Roshini Shetty, a certified basal implantologist with over 15 years of experience, the clinic offers consultations, advanced dental procedures, and personalized care for patients with various dental needs.
 
-**Areas:** Dental · Healthcare · Bengaluru · BasalImplants · Clinic
+**Areas:** Dental · Healthcare · Bengaluru · Implants · Cosmetic Dentistry · Company
 
 ## Virohana Dental Clinic on APIs.io
 
@@ -92,18 +92,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 6.3** — minimal · rubric 0.27.0 · scored 2026-11-28
+**Kin Score 7.8** — minimal · rubric 0.30.0 · scored 2026-11-28
 
 | Facet | Score |
 |---|---|
-| Discoverability | 48.3 |
+| Discoverability | 65.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 2.4 |
 | Access clarity | 0.0 |
 
-**Agent readiness 8.9** — agent-aware
+**Agent readiness 9.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -119,7 +119,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | conformant |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -129,6 +129,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 9.4** — Health
 
